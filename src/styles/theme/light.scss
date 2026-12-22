@@ -1,9 +1,9 @@
 :root {
   color-scheme: light;
-  --bg: $color-grey-50;
-  --bg-card: $color-white;
-  --text: $color-grey-950;
-  --shdow-header: 0 2px 4px 0 rgba(0, 0, 0, 0.06);
+  --bg: #{$color-grey-50};
+  --bg-card: #{$color-white};
+  --text: #{$color-grey-950};
+  --shadow-header: 0 2px 4px 0 rgba(0, 0, 0, 0.06);
   --shadow-active: 0 2px 9px 0 rgba(0, 0, 0, 0.05);
-  --shdow-card: 0 0 7px 2px rgba(0, 0, 0, 0.1);
+  --shadow-card: 0 0 7px 2px rgba(0, 0, 0, 0.1);
 }
