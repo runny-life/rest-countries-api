@@ -1,0 +1,41 @@
+.header {
+  padding-block: rem(30px);
+  background-color: var(--bg-card);
+  box-shadow: var(--shadow-header);
+
+  @include desktop {
+    padding-block: rem(23.5px);
+  }
+}
+
+.headerInner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.title {
+  font-weight: $ff-extra-bold;
+  font-size: fluid(14px, 24px, 768px, 1280px);
+  line-height: 1.43;
+
+  @include tablet {
+    line-height: 1.38;
+  }
+}
+
+.toggleTheme {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: rem(8px);
+  font-weight: $ff-semi-bold;
+  font-size: fluid(12px, 16px, 768px, 1280px);
+  line-height: 1.35;
+  background: none;
+  border: none;
+
+  @include tablet {
+    line-height: 2;
+  }
+}

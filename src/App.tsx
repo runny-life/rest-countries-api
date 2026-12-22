@@ -1,9 +1,11 @@
-import { useCountries } from '@/hooks/useCountries.tsx';
+import Header from '@/components/Header/Header.tsx';
 
 function App() {
-  const { data, status } = useCountries();
-
-  return <>{status === 'success' && data.length}</>;
+  return (
+    <>
+      <Header />
+    </>
+  );
 }
 
 export default App;
