@@ -1,3 +1,5 @@
+@use '../abstracts/variables' as *;
+
 :root[data-theme='dark'] {
   color-scheme: dark;
   --bg: #{$color-blue-950};

@@ -1,3 +1,5 @@
+@use '../abstracts/variables' as *;
+
 :root {
   color-scheme: light;
   --bg: #{$color-grey-50};
