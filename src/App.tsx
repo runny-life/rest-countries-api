@@ -1,5 +1,9 @@
+import { useCountries } from '@/hooks/useCountries.tsx';
+
 function App() {
-  return <h1>Hello world!</h1>;
+  const { data, status } = useCountries();
+
+  return <>{status === 'success' && data.length}</>;
 }
 
 export default App;
