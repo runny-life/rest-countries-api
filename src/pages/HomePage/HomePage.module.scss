@@ -8,9 +8,25 @@
   align-items: start;
   justify-content: space-between;
   gap: rem(40px);
+  padding-bottom: fluid(32px, 48px, 375px, 768px);
 
   @include tablet {
     flex-direction: row;
     gap: rem(8px);
+  }
+}
+
+.list {
+  display: grid;
+  grid-template-columns: 1fr;
+  justify-content: center;
+  gap: fluid(40px, 72px, 375px, 768px);
+
+  @include tablet {
+    grid-template-columns: repeat(2, minmax(0, rem(264px)));
+  }
+
+  @include desktop {
+    grid-template-columns: repeat(4, minmax(0, rem(264px)));
   }
 }

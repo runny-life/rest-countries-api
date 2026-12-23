@@ -1,9 +1,21 @@
 import styles from './FilterSelect.module.scss';
 import ArrowDownIcon from '@/components/Icons/ArrowDownIcon.tsx';
+import type { Region } from '@/types/country.ts';
+
+export interface RegionOption {
+  label: string;
+  value: Region;
+}
+
+const REGIONS: RegionOption[] = [
+  { label: 'Africa', value: 'Africa' },
+  { label: 'America', value: 'Americas' },
+  { label: 'Asia', value: 'Asia' },
+  { label: 'Europe', value: 'Europe' },
+  { label: 'Oceania', value: 'Oceania' },
+];
 
 function FilterSelect() {
-  const REGIONS = ['Africa', 'America', 'Asia', 'Europe', 'Oceania'];
-
   return (
     <div className={styles.filter}>
       <button className={styles.select} type="button">
@@ -12,10 +24,10 @@ function FilterSelect() {
       </button>
       <div className={styles.dropdown}>
         <ul className={styles.list} role="list">
-          {REGIONS.map((region, index) => (
-            <li key={index}>
+          {REGIONS.map((region) => (
+            <li key={region.value}>
               <button className={styles.regionButton} type="button">
-                {region}
+                {region.label}
               </button>
             </li>
           ))}

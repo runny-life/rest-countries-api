@@ -1,27 +1,24 @@
 import { useEffect, useState } from 'react';
 
-export type IsDark = true | false;
-
 export function useTheme() {
-  const [isDark, setIsDark] = useState<IsDark>(
-    () => document.documentElement.dataset.theme === 'dark',
-  );
+  const [theme, setTheme] = useState(() => document.documentElement.dataset.theme);
+
+  const isDark = theme === 'dark';
 
   const handleToggleTheme = () => {
-    setIsDark((prevState) => !prevState);
-  };
-
-  useEffect(() => {
-    const nextTheme = isDark ? 'dark' : 'light';
-
-    document.documentElement.dataset.theme = nextTheme;
+    const nextTheme = isDark ? 'light' : 'dark';
 
     try {
       localStorage.setItem('theme', nextTheme);
     } catch {
       /*  storage unavailable: the theme will change, but it won't be saved */
     }
-  }, [isDark]);
+    setTheme(nextTheme);
+  };
+
+  useEffect(() => {
+    document.documentElement.dataset.theme = theme;
+  }, [theme]);
 
   return { isDark, handleToggleTheme };
 }

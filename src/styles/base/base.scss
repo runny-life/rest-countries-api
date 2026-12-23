@@ -16,7 +16,12 @@ main {
 }
 
 .container {
-  max-width: rem(1272px);
-  padding-inline: fluid(16px, 40px, 375px, 768px);
+  max-width: calc(rem(1272px) + rem(16px) * 2);
+  padding-inline: rem(16px);
   margin-inline: auto;
+
+  @include tablet {
+    max-width: calc(rem(1272px) + rem(40px) * 2);
+    padding-inline: rem(40px);
+  }
 }

@@ -1,0 +1,52 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: rem(22px);
+  background-color: var(--bg-card);
+  box-shadow: var(--shadow-card);
+  border-radius: rem(5px);
+  text-decoration: none;
+}
+
+.imageWrapper {
+  height: rem(160px);
+  border-radius: rem(5px) rem(5px) 0 0;
+  overflow: hidden;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: rem(16px);
+  padding-inline: rem(24px);
+  padding-bottom: rem(48px);
+}
+
+.title {
+  font-weight: $ff-extra-bold;
+  font-size: rem(18px);
+  line-height: 1.45;
+}
+
+.infoWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: rem(8px);
+}
+
+.info {
+  font-weight: $ff-semi-bold;
+  font-size: rem(14px);
+  line-height: 1.14;
+
+  & span {
+    font-weight: $ff-light;
+  }
+}
