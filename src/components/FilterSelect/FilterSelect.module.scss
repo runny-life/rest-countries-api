@@ -1,0 +1,49 @@
+.filter {
+  position: relative;
+  max-width: rem(200px);
+  width: 100%;
+  font-weight: $ff-regular;
+  font-size: fluid(12px, 14px, 375px, 768px);
+  line-height: 1.35;
+
+  @include tablet {
+    line-height: 1.45;
+  }
+}
+
+.select {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: fluid(48px, 56px, 375p, 768px);
+  padding-inline: rem(24px);
+
+  background-color: var(--bg-card);
+  border: none;
+  border-radius: rem(5px);
+  box-shadow: var(--shadow-active);
+}
+
+.dropdown {
+  position: absolute;
+  top: calc(100% + rem(8px));
+  left: 0;
+  width: 100%;
+  padding-inline: rem(24px);
+  padding-block: rem(16px);
+  background-color: var(--bg-card);
+  border-radius: 5px;
+  box-shadow: var(--shadow-active);
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: rem(8px);
+}
+
+.regionButton {
+  background: none;
+  border: none;
+}

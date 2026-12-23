@@ -1,9 +1,13 @@
+.form {
+  max-width: rem(480px);
+  width: 100%;
+}
+
 .field {
   display: flex;
   align-items: center;
   justify-content: start;
   gap: rem(24px);
-  max-width: rem(480px);
   height: fluid(48px, 56px, 375px, 768px);
   padding-inline: rem(32px);
   background-color: var(--bg-card);
