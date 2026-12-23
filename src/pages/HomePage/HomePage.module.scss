@@ -1,0 +1,16 @@
+.section {
+  padding-block: fluid(24px, 48px, 375px, 768px);
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: space-between;
+  gap: rem(40px);
+
+  @include tablet {
+    flex-direction: row;
+    gap: rem(8px);
+  }
+}
