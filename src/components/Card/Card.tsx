@@ -2,9 +2,9 @@ import styles from './Card.module.scss';
 import type { Country } from '@/types/country.ts';
 import { Link } from 'react-router';
 
-function Card({ flag, name, population, region, capital }: Country) {
+function Card({ flag, name, population, region, capital, alpha3Code }: Country) {
   return (
-    <Link className={styles.card} to={'/country'}>
+    <Link className={styles.card} to={`/country/${alpha3Code}`}>
       <div className={styles.imageWrapper}>
         <img className={styles.image} src={flag} alt="" />
       </div>
