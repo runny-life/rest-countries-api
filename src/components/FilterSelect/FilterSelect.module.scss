@@ -18,11 +18,16 @@
   width: 100%;
   height: fluid(48px, 56px, 375px, 768px);
   padding-inline: rem(24px);
-
   background-color: var(--bg-card);
   border: none;
   border-radius: rem(5px);
   box-shadow: var(--shadow-active);
+}
+
+.select[aria-expanded='true'] + .dropdown {
+  scale: 1;
+  opacity: 1;
+  visibility: visible;
 }
 
 .dropdown {
@@ -35,6 +40,14 @@
   background-color: var(--bg-card);
   border-radius: 5px;
   box-shadow: var(--shadow-active);
+  scale: 0;
+  opacity: 0;
+  visibility: hidden;
+  transform-origin: top;
+  transition:
+    scale 0.3s ease-in-out,
+    opacity 0.2s ease-in-out,
+    visibility 0.3s ease-in-out;
 }
 
 .list {
